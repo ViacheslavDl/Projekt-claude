@@ -1,8 +1,8 @@
 {
-  "sessions": 8,
-  "tonnage": 30315,
-  "streak": 8,
-  "lastDate": "Wed Apr 15 2026",
+  "sessions": 9,
+  "tonnage": 34601,
+  "streak": 9,
+  "lastDate": "Fri May 22 2026",
   "PRs": {
     "Приседания со штангой": {
       "weight": 20,
@@ -105,9 +105,9 @@
       "completionTotal": 200
     },
     "w3": {
-      "tonnage": 7243,
-      "sessions": 2,
-      "completionTotal": 180
+      "tonnage": 11529,
+      "sessions": 3,
+      "completionTotal": 280
     }
   }
 }
