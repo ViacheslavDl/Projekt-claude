@@ -1,5 +1,127 @@
 [
   {
+    "date": "22.05.2026",
+    "dateISO": "2026-05-22",
+    "week": 3,
+    "workout": "A",
+    "variant": 0,
+    "workoutType": "main",
+    "title": "ТРЕНИРОВКА A",
+    "duration": null,
+    "completed": 5,
+    "total": 5,
+    "completionPct": 100,
+    "tonnage": 4286,
+    "notes": "",
+    "exercises": [
+      {
+        "name": "Жим штанги лёжа",
+        "sets": [
+          {
+            "weight": "22.5",
+            "reps": "12",
+            "done": true
+          },
+          {
+            "weight": "25",
+            "reps": "12",
+            "done": true
+          },
+          {
+            "weight": "27.5",
+            "reps": "10",
+            "done": true
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Жим ногами в тренажёре",
+        "sets": [
+          {
+            "weight": "75.7",
+            "reps": "10",
+            "done": true
+          },
+          {
+            "weight": "75.7",
+            "reps": "10",
+            "done": true
+          },
+          {
+            "weight": "75.7",
+            "reps": "10",
+            "done": true
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Тяга верхнего блока к груди",
+        "sets": [
+          {
+            "weight": "28",
+            "reps": "10",
+            "done": true
+          },
+          {
+            "weight": "30",
+            "reps": "10",
+            "done": true
+          },
+          {
+            "weight": "35",
+            "reps": "10",
+            "done": true
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Жим гантелей сидя (с опорой)",
+        "sets": [
+          {
+            "weight": "8",
+            "reps": "10",
+            "done": true
+          },
+          {
+            "weight": "8",
+            "reps": "10",
+            "done": true
+          },
+          {
+            "weight": "8",
+            "reps": "10",
+            "done": true
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Планка на предплечьях",
+        "sets": [
+          {
+            "weight": "",
+            "reps": "30 сек",
+            "done": true
+          },
+          {
+            "weight": "",
+            "reps": "30 сек",
+            "done": true
+          },
+          {
+            "weight": "",
+            "reps": "30 сек",
+            "done": true
+          }
+        ],
+        "notes": ""
+      }
+    ]
+  },
+  {
     "date": "15.04.2026",
     "dateISO": "2026-04-15",
     "week": 3,
