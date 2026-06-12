@@ -1,8 +1,8 @@
 {
-  "sessions": 9,
-  "tonnage": 34601,
-  "streak": 9,
-  "lastDate": "Fri May 22 2026",
+  "sessions": 10,
+  "tonnage": 38901,
+  "streak": 10,
+  "lastDate": "Fri Jun 12 2026",
   "PRs": {
     "Приседания со штангой": {
       "weight": 20,
@@ -45,8 +45,8 @@
       "date": "27.03.2026"
     },
     "Тяга верхнего блока к груди": {
-      "weight": 40,
-      "date": "15.04.2026"
+      "weight": 42.5,
+      "date": "12.06.2026"
     },
     "Жим ногами в тренажёре": {
       "weight": 80,
@@ -105,9 +105,9 @@
       "completionTotal": 200
     },
     "w3": {
-      "tonnage": 11529,
-      "sessions": 3,
-      "completionTotal": 280
+      "tonnage": 15829,
+      "sessions": 4,
+      "completionTotal": 380
     }
   }
 }
